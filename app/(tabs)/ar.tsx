@@ -3,7 +3,7 @@ import { StyleSheet } from 'react-native';
 import { ViroARSceneNavigator } from '@reactvision/react-viro';
 import OpeningScene from '@/components/ar-scenes/OpeningScene';
 
-export default function ARHome() {
+export default function ARScreen() {
   return (
     <ViroARSceneNavigator
       initialScene={{ scene: OpeningScene }}
